@@ -26,6 +26,15 @@
   footer{margin-top:40px;padding-top:18px;border-top:2px solid var(--line);font-size:12px;color:var(--ink3);line-height:1.85;}
   .flag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:5px;background:#eef2f7;color:#475569;margin-left:6px;vertical-align:middle;} .flag.new{background:#dcfce7;color:#166534;} .flag.old{background:#f1f5f9;color:#64748b;} .flag.risk{background:#fee2e2;color:#991b1b;} .flag.fix{background:#dbeafe;color:#1e40af;}
   @media(max-width:680px){.wrap{padding:16px 12px 40px;} header.top{padding:18px 16px;} header.top h1{font-size:19px;} table{font-size:12.5px;} th,td{padding:6px 5px;}}
+
+  /* 移动端适配补丁（2026-12-14）：宽表在卡片内横向滚动，页面不横向溢出 */
+  @media(max-width:680px){
+    table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;}
+    table::-webkit-scrollbar{height:4px;}
+    table::-webkit-scrollbar-thumb{background:#c9d4e2;border-radius:2px;}
+    th:first-child,td:first-child{white-space:nowrap;}
+    img{max-width:100%;height:auto;}
+  }
 </style></head><body><div class="wrap">
 <header class="top"><h1>每日推送 · 2026-12-11（星期五）· 常规版 · 第 75 期</h1>
 <div class="sub">主线一：美股昨夜全线暴跌约 3%——11 月 CPI 全中预期（整体 -0.1% 环比／+3.7% 同比、核心 +0.2% 环比／+2.9% 同比），但核心同比升至 5 月以来最高、未四舍五入核心环比 +0.245% 偏鹰，叠加 Nscale 数据中心融资暂停，偏鸽定价被打折 · 主线二：亚太跟跌（台股 -5.18%、韩股 -4.39%、日经 -3.22%），A 股相对抗跌（上证 -0.65%、成交 1.72 万亿元、超 2,900 股上涨），恒指盘中跌破 22,000 后收 -0.95% · 主线三：中央经济工作会议闭幕——扩内需置首位、以高质量发展促进居民增收、房地产「坚定不移控增量、分类施策去库存」、完善资本市场稳市机制，消费与餐饮是今日 A 股少数红盘方向</div>

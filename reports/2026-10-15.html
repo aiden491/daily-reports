@@ -50,6 +50,15 @@ footer{margin-top:36px;padding-top:16px;border-top:2px dashed rgba(42,67,116,.3)
 .back{display:inline-block;margin-bottom:14px;font-size:13.5px;color:var(--accent);text-decoration:none}
 .back:hover{text-decoration:underline}
 @media(max-width:640px){.wrap{padding:14px 10px 40px}.top{padding:20px}.top h1{font-size:18px}table{font-size:12px}}
+
+  /* 移动端适配补丁（2026-12-14）：宽表在卡片内横向滚动，页面不横向溢出 */
+  @media(max-width:680px){
+    table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;}
+    table::-webkit-scrollbar{height:4px;}
+    table::-webkit-scrollbar-thumb{background:#c9d4e2;border-radius:2px;}
+    th:first-child,td:first-child{white-space:nowrap;}
+    img{max-width:100%;height:auto;}
+  }
 </style>
 <body>
 <div class="wrap">

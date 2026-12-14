@@ -78,6 +78,15 @@ header.top h1{font-size:19px;}
 table{font-size:12.5px;}
 th,td{padding:6px 5px;}
 }
+
+  /* 移动端适配补丁（2026-12-14）：宽表在卡片内横向滚动，页面不横向溢出 */
+  @media(max-width:680px){
+    table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;}
+    table::-webkit-scrollbar{height:4px;}
+    table::-webkit-scrollbar-thumb{background:#c9d4e2;border-radius:2px;}
+    th:first-child,td:first-child{white-space:nowrap;}
+    img{max-width:100%;height:auto;}
+  }
 </style></head><body><div class="wrap"><header class="top">
 <h1>每日推送 · 2026-11-27（星期五）</h1>
 <div class="subtitle">国常会稳市引爆午后暴拉：上证 +3.73%、创业板 +11.61%、成交 2.02 万亿 · 恒指 +2.15%、恒科 +6.03%，目标池均值 +0.12% 跑输 2.03 个百分点 · 铁水七连降破 228 万吨、铁矿补跌触发条件兑现，黄金白银超卖反弹暴涨</div>

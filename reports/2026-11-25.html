@@ -78,6 +78,15 @@ header.top h1{font-size:19px;}
 table{font-size:12.5px;}
 th,td{padding:6px 5px;}
 }
+
+  /* 移动端适配补丁（2026-12-14）：宽表在卡片内横向滚动，页面不横向溢出 */
+  @media(max-width:680px){
+    table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;}
+    table::-webkit-scrollbar{height:4px;}
+    table::-webkit-scrollbar-thumb{background:#c9d4e2;border-radius:2px;}
+    th:first-child,td:first-child{white-space:nowrap;}
+    img{max-width:100%;height:auto;}
+  }
 </style></head><body><div class="wrap"><header class="top">
 <h1>每日推送 · 2026-11-25（星期三）</h1>
 <div class="subtitle">AI 出清第二波席卷亚太、恒指七连跌破 22,000 · 目标池逆势 4 涨 3 跌、均值 +1.12% 跑赢恒指 2.26 个百分点 · 黄金利率压顶与央行购金托底对撞、金银比升至 87.33</div>
