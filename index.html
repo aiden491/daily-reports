@@ -3,17 +3,48 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>每日资讯报告 · 存档</title>
+<title>日报站 · 总入口</title>
 <link rel="stylesheet" href="css/style.css">
+<style>
+.portal{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0 6px}
+.portal a.col{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;text-decoration:none;color:var(--ink);box-shadow:0 1px 3px rgba(16,24,40,.04)}
+.portal a.col:hover{border-color:var(--accent)}
+.portal .who{font-size:12.5px;color:var(--ink3)}
+.portal .name{font-size:18px;font-weight:700;color:var(--accent);margin:4px 0 6px}
+.portal .desc{font-size:13.5px;color:var(--ink2);line-height:1.7}
+.portal .latest{font-size:12.5px;color:var(--ink3);margin-top:10px}
+@media(max-width:680px){.portal{grid-template-columns:1fr}}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#0f141b;--card:#171f29;--ink:#e6edf5;--ink2:#a7b3c2;--ink3:#7d8b9c;--line:#2a3646;--accent:#7ab3ff;--chipbg:#1e2936}
+  .toolbar input[type=search],.toolbar select{background:var(--card)}
+}
+</style>
 </head>
 <body>
 <div class="wrap">
 
 <header class="top">
-  <h1>每日资讯报告</h1>
-  <div class="sub">7 只港股 · 3 个大宗商品 · 每日自动搜集整理</div>
-  <div class="meta" id="site-meta">正在加载…</div>
+  <h1>日报站</h1>
+  <div class="sub">两个栏目，各自独立存档</div>
 </header>
+
+<div class="portal">
+  <a class="col" href="#lanlan">
+    <div class="who">兰兰</div>
+    <div class="name">每日资讯报告</div>
+    <div class="desc">7 只港股 · 3 个大宗商品 · 工作日自动搜集整理</div>
+    <div class="latest" id="lanlan-latest">最新一期：2026-12-23</div>
+  </a>
+  <a class="col" href="dalao/">
+    <div class="who">昊昊</div>
+    <div class="name">大佬日报（AI+投资）</div>
+    <div class="desc">外国 AI 与投资大佬的一手发言和披露动作 · 每天出刊</div>
+    <div class="latest">最新一期：2026-12-24</div>
+  </a>
+</div>
+
+<h2 class="sec" id="lanlan">兰兰 · 每日资讯报告</h2>
+<div class="meta" id="site-meta" style="font-size:12.5px;color:var(--ink3)">正在加载…</div>
 
 <div class="toolbar">
   <input id="search" type="search" placeholder="搜索报告（公司名 / 关键词 / 日期如 2026-10-08）">
@@ -35,5 +66,13 @@
 
 </div>
 <script src="js/app.js"></script>
+<script>
+// 兰兰栏目卡片的最新日期跟随 data/reports.json 自动更新，昊昊侧无需改首页
+fetch("data/reports.json").then(r=>r.json()).then(d=>{
+  if(d.reports&&d.reports.length){
+    document.getElementById("lanlan-latest").textContent="最新一期："+d.reports[0].date;
+  }
+}).catch(()=>{});
+</script>
 </body>
 </html>
