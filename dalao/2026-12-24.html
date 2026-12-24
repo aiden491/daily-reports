@@ -1,40 +1,100 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>大佬日报（AI+投资）· 2026-12-24</title>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大佬日报（AI+投资）· 2026年12月24日</title>
 <style>
-:root{--bg:#f4f6f9;--card:#fff;--ink:#1b2430;--ink2:#4a5568;--line:#e3e8ef;--accent:#1f4e79}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.75}
-.wrap{max-width:860px;margin:0 auto;padding:24px 18px 56px}
-header.top{background:linear-gradient(135deg,#1f4e79,#2c6ea8);color:#fff;border-radius:14px;padding:24px 26px;box-shadow:0 6px 20px rgba(31,78,121,.18)}
-header.top h1{margin:0;font-size:23px}header.top .sub{font-size:13.5px;opacity:.94;margin-top:6px}
-article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-top:18px}
-article h2{font-size:18px;margin:26px 0 10px;padding-left:12px;border-left:5px solid var(--accent)}
-article p{margin:12px 0}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.back{display:inline-block;margin-bottom:14px;font-size:13.5px;font-weight:600}
-footer{margin-top:28px;font-size:12px;color:var(--ink2)}
-@media(max-width:680px){.wrap{padding:16px 12px 40px}article{padding:16px}}
-@media(prefers-color-scheme:dark){:root{--bg:#0f141b;--card:#171f29;--ink:#e6edf5;--ink2:#a7b3c2;--line:#2a3646;--accent:#7ab3ff}}
+:root{--bg:#f4f6f9;--card:#fff;--ink:#1a2433;--ink2:#4a5a6e;--ink3:#8494a7;--line:#e3e9f0;--accent:#1f4e79;--accent2:#2e75b6;--chip:#eaf1f8;--ai:#1f4e79;--inv:#7a4a12;--invchip:#faf0e0;--shadow:0 1px 3px rgba(20,40,70,.07)}
+@media(prefers-color-scheme:dark){:root{--bg:#0e141c;--card:#161f2b;--ink:#e7eef7;--ink2:#a9b8ca;--ink3:#77879a;--line:#263446;--accent:#7ab3ff;--accent2:#9cc4ff;--chip:#1c2a3d;--ai:#7ab3ff;--inv:#e0aa5e;--invchip:#2c2317;--shadow:none}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 48px}
+a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
+.back{display:inline-block;margin:18px 0 14px;font-size:14px;color:var(--ink3)}
+.hero{background:linear-gradient(135deg,#163a5c,#1f4e79 60%,#2e75b6);color:#fff;border-radius:16px;padding:26px 24px 22px;box-shadow:var(--shadow)}
+.hero .kicker{font-size:13px;letter-spacing:.18em;opacity:.75;margin-bottom:6px}
+.hero h1{margin:0;font-size:27px;line-height:1.3}
+.hero .date{margin-top:8px;font-size:14px;opacity:.85}
+.hero .window{margin-top:2px;font-size:13px;opacity:.65}
+.lede{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:16px 0 8px;box-shadow:var(--shadow);font-size:16.5px}
+.lede b{color:var(--accent)}
+.sec{display:flex;align-items:center;gap:10px;margin:30px 0 14px}
+.sec .bar{width:4px;height:22px;border-radius:2px;background:var(--ai)}
+.sec.inv .bar{background:var(--inv)}
+.sec h2{margin:0;font-size:20px}
+.sec .hint{font-size:13px;color:var(--ink3)}
+.topic{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px 14px;margin-bottom:14px;box-shadow:var(--shadow)}
+.topic h3{margin:0 0 10px;font-size:17px;line-height:1.45}
+.topic p{margin:0 0 12px}
+.topic p:last-child{margin-bottom:4px}
+.tag{display:inline-block;font-size:12px;line-height:1;padding:3px 8px;border-radius:20px;background:var(--chip);color:var(--ai);vertical-align:2px;margin-right:6px;white-space:nowrap}
+.inv .tag{background:var(--invchip);color:var(--inv)}
+.src{font-size:13px;white-space:nowrap}
+.src a{color:var(--ink3);border-bottom:1px dotted var(--ink3)}
+.src a:hover{color:var(--accent2);text-decoration:none}
+.people{font-weight:600}
+.noinfo{border:1px dashed var(--line);border-radius:14px;padding:14px 20px;color:var(--ink2);font-size:14.5px;margin-top:26px}
+.noinfo b{color:var(--ink)}
+footer{margin-top:22px;font-size:13px;color:var(--ink3);text-align:center;line-height:1.7}
+@media(max-width:480px){.hero{padding:22px 18px 18px}.hero h1{font-size:24px}.topic{padding:16px 16px 12px}.lede{padding:14px 16px}}
 </style>
-</head><body><div class="wrap">
-<a class="back" href="./">← 大佬日报存档</a> · <a class="back" href="../">总入口</a>
-<header class="top"><h1>大佬日报（AI+投资）</h1><div class="sub">外国 AI 与投资大佬的一手发言和披露动作 · 昊昊</div></header>
-<article>
-<p><strong>2026年12月24日（星期四）</strong>｜窗口：12月23日（美东）为主，重大事项扩至48小时并标注</p>
-<p>一句话：奥特曼把&quot;限速&quot;从口号升级成联邦机构蓝图、OpenAI先在内部把安全审查做成硬闸门；投资侧Burry清仓英伟达两天后转身做多博通，阿克曼公开指责美联储加息是政策失误。</p>
-<h2>AI大佬</h2>
-<p><strong>1. 奥特曼（12月23日，一手帖，媒体转述原话）</strong>：在X发长帖提议新设联邦AI机构，双重使命是防灾难性危害+普及收益，只管最强实验室和可能造成灾难性危害的系统；机构应设共同能力上限、越限前须过安全审查，并&quot;最终必须限制AI相对人类能有多聪明&quot;。<a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">来源</a></p>
-<p><strong>2. OpenAI（12月22日，公司一手公告）</strong>：所有涉及推理的研究任务必须先有获批的safety case才能运行，由中央系统Control Room自动强制执行、无审查不给模型输出；9–11月主线训练至少暂停41次。<a href="https://openai.com/index/openai-safety-cases-update/">来源</a></p>
-<p><strong>3. Anthropic/Claude（12月22日，公司一手公告）</strong>：Saved Logins开始向美国Pro/Max/Ultra用户灰度，Claude可在浏览器任务中代登录网站，默认每次passkey批准、也可设&quot;始终允许&quot;（该模式密钥由Anthropic保管），密码90天过期。<a href="https://pehel.com/en/article/claude-can-now-save-your-passwords-and-sign-in-for-youheres-the-catch-8uctyq">来源</a></p>
-<p><strong>4. Anthropic额度（假期活动，第三方追踪站汇总）</strong>：符合条件的付费计划12月21日至1月3日用量按半价计（等效2倍额度），另有一次免费限额重置须在12月24日23:59（美西）前在Settings→Usage用掉。<a href="https://resettoken.com/zh/privacy/">来源</a></p>
-<p><strong>5. Logan Kilpatrick/Google（12月22日a16z播客，原话转述）</strong>：Google AI Studio负责人自嘲个人agent提醒太多、生活像&quot;第二份兼职&quot;，称行业还在&quot;第一局&quot;；2027年用户会转向已托付数据的公司。<a href="https://vestibg.com/2026/12/23/google-deepminds-kilpatrick-says-personal-ai-agents-feel-like-a-second-part-time-job/">来源</a></p>
-<p><strong>6. 马斯克/黄仁勋（12月23日，纽约时报报道，未经公司确认）</strong>：SpaceX据报2027年拟买约2500亿美元英伟达芯片、约占英伟达预期销售额三分之一，成为其最大客户，马斯克曾因价格数次暂停采购、也在试AMD/Groq/Cerebras。<a href="https://www.morningstar.com/news/marketwatch/20261223100/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet">来源</a></p>
-<h2>投资大佬</h2>
-<p><strong>1. Michael Burry（12月23日Substack自述，媒体转述）</strong>：清仓英伟达两天后新建博通多头（普通股+LEAP看涨期权，&quot;规模不小、未满仓&quot;），称博通&quot;进入收入超高速增长期&quot;，是&quot;英伟达统治消退、AI走向本地小模型时的天然赢家&quot;；同时维持Palantir及私募信贷相关空头。<a href="https://in.tradingview.com/news/stocktwits:9907ace79094b:0-big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/">来源</a></p>
-<p><strong>2. Bill Ackman（12月23日报道转述其表态）</strong>：称市场认为美联储12月加息至4.00%–4.25%是政策失误、可能把经济推入衰退，主张接受3%通胀而非为2%目标继续紧缩。<a href="https://masto.ai/@unusual_whales/117832917463706493">来源</a></p>
-<p><strong>3. Cathie Wood/ARK（12月15–23日持仓变化，ARK每日披露汇总）</strong>：ARKK的台积电持股一周增20.1%（15.2万→18.2万股），英伟达持股同期降46.2%（84.1万→45.3万股）；注：这是持仓股数变化、无逐笔交易日期。<a href="https://upside.pandobit.com/en/news/2026/12/cathie-wood-s-ark-boosted-its-taiwan-semiconductor-stake-20-in-a-week-while-3932293/">来源</a></p>
-<p><strong>今日无料名单</strong>：Demis Hassabis、Pichai、扎克伯格、纳德拉（无新表态）、达利欧、德鲁肯米勒、Tepper、Howard Marks、Greg Abel——过去24小时无实质一手发言或新披露，不凑数。</p>
-<p><em>注：本刊只记录大佬言行与披露，不构成投资建议；13F为季度披露、滞后最长45天，本期未引用。</em></p>
-</article>
-<footer>本刊只记录大佬言行与披露，不构成投资建议。</footer>
-</div></body></html>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../">← 总入口</a>
+<header class="hero">
+<div class="kicker">大佬日报 · AI + 投资</div>
+<h1>限速写成蓝图，芯片集体换边</h1>
+<div class="date">2026年12月24日 · 星期四</div>
+<div class="window">窗口：过去24–48小时为主，中国AI与价值派近两周相关动态按日期标注收录</div>
+</header>
+<div class="lede"><b>一句话：</b>奥特曼把"限速"写成联邦机构蓝图、OpenAI先在内部把安全审查做成硬闸门；中国大厂年末集体把AI组织与决策权往回收；投资侧伯里与伍德同向从英伟达换边，价值派三季调仓披露显示段永平大幅降AI仓位、李录只加中概。</div>
+
+<div class="sec"><span class="bar"></span><h2>AI</h2><span class="hint">外国与中国大佬 · 模型 / 额度 / 技术</span></div>
+
+<article class="topic"><h3>限速从口号变成制度设计</h3>
+<p><span class="tag">一手帖</span><span class="people">奥特曼</span>（12月23日，媒体转述原话）在X发长帖提议新设联邦AI机构，双重使命是防灾难性危害+普及收益，只管最强实验室和可能造成灾难性危害的系统；机构应设共同能力上限、越限前须过安全审查，并"最终必须限制AI相对人类能有多聪明"。 <span class="src"><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">来源</a></span></p>
+<p><span class="tag">公司公告</span>OpenAI同周的内部动作与之呼应：12月22日公告，所有涉及推理的研究任务必须先有获批的安全案例才能运行，由中央系统Control Room自动强制执行、无审查不给模型输出，9–11月主线训练至少暂停41次。 <span class="src"><a href="https://openai.com/index/openai-safety-cases-update/">来源</a></span></p></article>
+
+<article class="topic"><h3>智能体开始持有凭证，额度有重置可领</h3>
+<p><span class="tag">公司公告</span>Anthropic的Claude（12月22日）Saved Logins开始向美国Pro/Max/Ultra用户灰度，可在浏览器任务中代登录网站，默认每次passkey批准、也可设"始终允许"（该模式密钥由Anthropic保管），密码90天过期。 <span class="src"><a href="https://pehel.com/en/article/claude-can-now-save-your-passwords-and-sign-in-for-youheres-the-catch-8uctyq">来源</a></span></p>
+<p><span class="tag">额度</span>假期活动（第三方追踪站汇总）：符合条件的付费计划12月21日至1月3日用量按半价计（等效2倍额度），另有一次免费限额重置须在12月24日23:59（美西）前在Settings→Usage用掉，过期作废。 <span class="src"><a href="https://resettoken.com/zh/privacy/">来源</a></span></p></article>
+
+<article class="topic"><h3>卖智能体的人说要克制，买芯片的人被曝下大单</h3>
+<p><span class="tag">播客原话</span>谷歌AI Studio负责人<span class="people">洛根·基尔帕特里克</span>（12月22日a16z播客）自嘲个人智能体提醒太多、生活像"第二份兼职"，称行业还在"第一局"，2027年用户会转向已托付数据的公司。 <span class="src"><a href="https://vestibg.com/2026/12/23/google-deepminds-kilpatrick-says-personal-ai-agents-feel-like-a-second-part-time-job/">来源</a></span></p>
+<p><span class="tag">媒体报道</span>算力侧，<span class="people">马斯克</span>与<span class="people">黄仁勋</span>同框一条未经公司确认的报道：纽约时报12月23日称SpaceX 2027年拟买约2500亿美元英伟达芯片、约占英伟达预期销售额三分之一，马斯克曾因价格数次暂停采购、也在试AMD/Groq/Cerebras；数字只能当报道看、不能当订单看。 <span class="src"><a href="https://www.morningstar.com/news/marketwatch/20261223100/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet">来源</a></span></p></article>
+
+<article class="topic"><h3>中国AI：组织与决策权年末集体上收</h3>
+<p><span class="tag">近两周</span><span class="people">吴泳铭</span>12月9日发全员信，在ATH事业群下成立企业AI事业部，整合千问办公、钉钉、Qoder、瓴羊四条企业级业务线，由陈宇森统筹，理由是大模型编程与智能体能力突破后传统独立软件边界消融、企业工作流被多智能体协同重构。 <span class="src"><a href="https://www.51cto.com/article/863614.html">来源</a></span></p>
+<p>字节12月8日由CEO梁汝波亲自兼任大模型部门Seed Model负责人；腾讯年内撤销AI Lab、合并成立基础模型部；百度把模型训练从业务线收回专门团队——四家方向一致：模型、产品与决策权往回收。 <span class="src"><a href="https://accesspath.com/ai-models/8239706-mxr19rtn7p3r">来源</a></span></p>
+<p><span class="people">李彦宏</span>11月在百度世界2026上提出"智能组织"：未来岗位收敛为Builder（创造）与Seller（连接）两类；<span class="people">马化腾</span>11月中旬在腾讯总办提出打破分散、50%的人守核心业务、50%的人上船打AI新战场。 <span class="src"><a href="https://www.ichaoqi.com/guandian/2026/1113/90187.html">来源</a></span></p></article>
+
+<article class="topic"><h3>中国模型：梁文锋小步快跑，闫俊杰绝地反击</h3>
+<p><span class="tag">12月上旬</span><span class="people">梁文锋</span>的DeepSeek 12月14日晚发布V4.1-Flash-1214，官网、App与API同步切换、价格不变、权重当天开源，重点强化自主操作电脑的智能体能力，并首次确认采用华为昇腾芯片联合训练。 <span class="src"><a href="https://hao.cnyes.com/post/283233">来源</a></span></p>
+<p><span class="people">闫俊杰</span>的MiniMax 12月6日发布2.74万亿参数旗舰模型M4，他在伙伴日公开承认上一代M3没训好、问题在组织——当时只有一个部门做语言模型，后改为全公司只优化前沿智能；<span class="people">杨植麟</span>同期谈Scaling时直言行业普遍使用的很多技术标准是八九年前的产物、正在成为瓶颈，优化器、注意力机制、残差连接等底层基石都需要重新设计。 <span class="src"><a href="https://accesspath.com/ai-models/3130-token-mxxy3frs52t8">来源</a></span></p></article>
+
+<div class="sec inv"><span class="bar"></span><h2>投资</h2><span class="hint">言论 · 相关新闻 · 调仓披露</span></div>
+<div class="inv">
+<article class="topic"><h3>芯片换边：伯里多博通，伍德挪向台积电</h3>
+<p><span class="tag">自述转述</span><span class="people">伯里</span>（12月23日Substack自述，媒体转述）清仓英伟达两天后新建博通多头（普通股+LEAP看涨期权，"规模不小、未满仓"），称博通"进入收入超高速增长期"，是"英伟达统治消退、AI走向本地小模型时的天然赢家"；同时维持Palantir及私募信贷相关空头。 <span class="src"><a href="https://in.tradingview.com/news/stocktwits:9907ace79094b:0-big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/">来源</a></span></p>
+<p><span class="tag">每日披露</span><span class="people">伍德</span>的ARK同方向：12月15–23日ARKK的台积电持股一周增20.1%（15.2万→18.2万股），英伟达持股同期降46.2%（84.1万→45.3万股）；注：这是持仓股数变化、无逐笔交易日期。 <span class="src"><a href="https://upside.pandobit.com/en/news/2026/12/cathie-wood-s-ark-boosted-its-taiwan-semiconductor-stake-20-in-a-week-while-3932293/">来源</a></span></p></article>
+
+<article class="topic"><h3>阿克曼把矛头指向政策利率</h3>
+<p><span class="tag">表态转述</span><span class="people">阿克曼</span>（12月23日报道转述其表态）称市场认为美联储12月加息至4.00%–4.25%是政策失误、可能把经济推入衰退，主张接受3%通胀而非为2%目标继续紧缩。 <span class="src"><a href="https://masto.ai/@unusual_whales/117832917463706493">来源</a></span></p></article>
+
+<article class="topic"><h3>价值派调仓披露：段永平降AI，李录加中概，但斌留核心</h3>
+<p><span class="tag">13F披露</span><span class="people">段永平</span>与<span class="people">李录</span>11月16日披露三季度13F（截至9月30日持仓，滞后披露）：段永平将英伟达持股从约628.1万股降至约231.9万股、减持约63%，谷歌减持约41.5%，清仓阿里巴巴，增持拼多多与特斯拉，小仓位新建SpaceX；李录三季度仅8只持仓，新增资金集中在拼多多（增持9.29%）与腾讯音乐（翻倍加仓），谷歌、伯克希尔等核心持仓一股未动，组合无AI芯片标的。 <span class="src"><a href="https://caifuhao.eastmoney.com/news/20261117195748316125900?from=guba&name=U3BhY2VY5ZCn&gubaurl=aHR0cDovL2d1YmFwb3N0LmVhc3Rtb25leS5jb20vbGlzdC8sdXNzcGN4Lmh0bWw%3d">来源</a></span></p>
+<p><span class="people">但斌</span>的东方港湾三季度反而加仓英伟达约15万股至123.25万股、占比约19%为第二大重仓；11月他表示硬件仓位整体减了一部分、往Meta、苹果、亚马逊、SpaceX调整，英伟达与海力士仓位没动，坚持人工智能十年大牛市判断。<span class="people">邱国鹭</span>、<span class="people">冯柳</span>所在的高毅资产三季度申报持仓中英伟达、美光、闪迪均已退出，台积电持股减少逾五成。 <span class="src"><a href="https://finance.eastmoney.com/a/202611173933130018.html">来源</a></span></p></article>
+
+<article class="topic"><h3>李蓓做多宽基，陈光明自购</h3>
+<p><span class="tag">11月末</span><span class="people">李蓓</span>11月27日发文披露已做多A股宽基指数：上周起持续卖出宽基指数看跌期权、连续买入股指，依据是风险溢价指标进入"大买"区间；12月3–4日彭博展望峰会上她从企业盈利、估值与资金行为分析经济"K型分化"，关注AI投资周期与国内需求修复。 <span class="src"><a href="https://finance.eastmoney.com/a/202611273941547430.html">来源</a></span></p>
+<p><span class="people">陈光明</span>的睿远基金11月27日公告拟运用固有资金申购旗下公募基金合计不低于1亿元，其洞见价值系列专户时隔五年多重启新客户申购。 <span class="src"><a href="https://finance.sina.cn/7x24/2026-11-27/detail-inkaefwe7823492.d.html">来源</a></span></p></article>
+</div>
+
+<div class="noinfo"><b>今日无料名单：</b>蒂博、布罗克曼、达里奥·阿莫迪、丹妮拉·阿莫迪、杰克·克拉克、贾里德·卡普兰、迈克·克里格、哈萨比斯、皮查伊、杰夫·迪恩、乔什·伍德沃德、纳德拉、扎克伯格、张一鸣、唐杰、王小川、阿贝尔、达利欧、德鲁肯米勒、特珀、霍华德·马克斯、张磊——过去24–48小时无实质一手发言或新披露，不凑数。</div>
+
+<footer>本刊只记录大佬言行与披露，不构成投资建议。<br>13F为季度披露、滞后最长45天，引用处已注明口径与时点。<br><a href="./">大佬日报存档</a> · <a href="../">总入口</a></footer>
+</div>
+</body>
+</html>
