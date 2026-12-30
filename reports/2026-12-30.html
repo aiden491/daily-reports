@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日推送 · 2026-12-30（星期三）· 常规版 · 第 88 期</title><style>
+  :root{--bg:#f4f6f9;--card:#ffffff;--ink:#1b2430;--ink2:#4a5568;--ink3:#7d8694;--line:#e3e8ef;--up:#c62828;--down:#2e7d32;--flat:#6b7280;--accent:#1f4e79;--accent2:#0f766e;--warn:#b45309;--gold:#a16207;--chipbg:#eef2f7;}
+  *{box-sizing:border-box;} body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.7;}
+  .wrap{max-width:1080px;margin:0 auto;padding:28px 20px 60px;}
+  header.top{background:linear-gradient(135deg,#1f4e79,#2c6ea8);color:#fff;border-radius:14px;padding:26px 28px;box-shadow:0 6px 20px rgba(31,78,121,.18);}
+  header.top h1{margin:0 0 6px;font-size:23px;letter-spacing:.5px;} header.top .sub{font-size:13.5px;opacity:.94;line-height:1.85;}
+  header.top .tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 11px;font-size:12px;margin-right:8px;margin-top:6px;}
+  .base{margin-top:16px;background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 18px;font-size:13.5px;color:#1e3a5f;line-height:1.85;}
+  .calendar{margin-top:16px;background:#fffbeb;border:1px solid #fde68a;border-left:5px solid #f59e0b;border-radius:10px;padding:14px 18px;font-size:13.5px;color:#5b4208;line-height:1.85;} .calendar b{color:#92400e;}
+  h2.sec{font-size:18px;margin:34px 0 14px;padding-left:12px;border-left:5px solid var(--accent);} h2.sec .en{font-size:12px;color:var(--ink3);font-weight:400;margin-left:8px;}
+  h3.sub{font-size:15.5px;margin:20px 0 8px;color:var(--accent2);} h4.co{font-size:14.5px;margin:16px 0 6px;color:var(--accent);}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:0 1px 3px rgba(16,24,40,.04);margin-bottom:16px;}
+  .concl{counter-reset:c;} .concl .item{position:relative;padding:12px 14px 12px 52px;margin-bottom:10px;background:var(--card);border:1px solid var(--line);border-radius:11px;box-shadow:0 1px 3px rgba(16,24,40,.04);}
+  .concl .item::before{counter-increment:c;content:counter(c);position:absolute;left:14px;top:12px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;}
+  .concl .item b{color:var(--accent);}
+  .kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:11px;} .kpi .k{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:13px 14px;box-shadow:0 1px 3px rgba(16,24,40,.04);}
+  .kpi .k .n{font-size:12.5px;color:var(--ink3);} .kpi .k .v{font-size:19px;font-weight:700;margin-top:3px;font-variant-numeric:tabular-nums;} .kpi .k .d{font-size:12.5px;margin-top:2px;font-variant-numeric:tabular-nums;}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0 4px;} th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;} th{background:#f0f4f9;color:#33475b;font-weight:600;white-space:nowrap;} td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+  .up{color:var(--up);font-weight:600;} .down{color:var(--down);font-weight:600;} .flat{color:var(--flat);font-weight:600;}
+  .note{font-size:12.5px;color:var(--ink3);line-height:1.75;margin-top:8px;}
+  .box{background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:13px 16px;margin:12px 0;font-size:13.5px;line-height:1.8;} .box.warn{background:#fff7ed;border-color:#fed7aa;} .box.good{background:#f0fdf4;border-color:#bbf7d0;} .box.alert{background:#fef2f2;border-color:#fecaca;} .box.blue{background:#eff6ff;border-color:#bfdbfe;}
+  ul.tight{margin:6px 0 6px 18px;padding:0;} ul.tight li{margin:4px 0;} p{margin:8px 0;}
+  .chip{display:inline-block;background:var(--chipbg);border:1px solid var(--line);border-radius:999px;padding:1px 9px;font-size:12px;color:var(--ink2);margin:0 4px 4px 0;}
+  footer{margin-top:40px;padding-top:18px;border-top:2px solid var(--line);font-size:12px;color:var(--ink3);line-height:1.85;}
+  .flag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:5px;background:#eef2f7;color:#475569;margin-left:6px;vertical-align:middle;} .flag.new{background:#dcfce7;color:#166534;} .flag.old{background:#f1f5f9;color:#64748b;} .flag.risk{background:#fee2e2;color:#991b1b;} .flag.fix{background:#dbeafe;color:#1e40af;}
+  @media(max-width:680px){.wrap{padding:16px 12px 40px;} header.top{padding:18px 16px;} header.top h1{font-size:19px;} table{font-size:12.5px;} th,td{padding:6px 5px;}}
+
+  /* 移动端适配补丁（2026-12-14）：宽表在卡片内横向滚动，页面不横向溢出 */
+  @media(max-width:680px){
+    table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;}
+    table::-webkit-scrollbar{height:4px;}
+    table::-webkit-scrollbar-thumb{background:#c9d4e2;border-radius:2px;}
+    th:first-child,td:first-child{white-space:nowrap;}
+    img{max-width:100%;height:auto;}
+  }
+</style></head><body><div class="wrap">
+<header class="top"><h1>每日推送 · 2026-12-30（星期三）</h1>
+<div class="sub">恒指收涨1.01%迎年末半日市 · 目标池餐饮领涨，海吉亚除净含息涨1.72% · 黄金跌至3,543美元，利率压制未松</div>
+<div><span class="tag">常规版</span><span class="tag">第88期</span><span class="tag">制表 小昊</span><span class="tag">2026-12-30 16:20</span><span class="tag">精简口径</span></div></header>
+<div class="base"><b>基准日：</b>港股为12-30收盘（个股15:55价、百胜半日价、中国食品当日值未取到）；A股为12-30收盘；美股与国际大宗为12-29收盘，黄金含12-30盘中；国内期货日盘未取到，黑色用12-29夜盘。<br>
+<b>导语：</b>港股年末完整交易日收官，汽车股领涨。A股沪强深弱，跌停多于涨停。目标池海底捞涨近5%。黄金续跌，豆粕外盘托底。</div>
+<div class="calendar"><b>日历框：</b>最大单点变量为2027-01-01芯片法案预计自动生效与中方回应。前置数据：金龙12-29跌3.79%、恒指今日涨1.01%。三种走法：①温和生效→修复延续；②强硬反制→科技再承压；③延期或留裁量→风险偏好回升。下期硬节点：12-31港股半日市、FOMC纪要（京时12-31 03:00）；2027-01-01停刊；01-04恢复常规。</div>
+<h2 class="sec">一、核心结论 <span class="en">7条</span></h2><div class="concl">
+<div class="item"><b>港股收官日修复，科技只跟涨。</b>恒指收22,723.81涨1.01%，恒科收3,525.40只涨0.37%，汽车股领涨、AI概念重挫。反向看金龙昨夜跌3.79%。判断：资金切向内需与汽车，不是科技反转。</div>
+<div class="item"><b>A股沪强深弱，情绪仍弱。</b>上证收3,583.57涨0.59%，创业板跌0.19%收2,195.34，涨停56家、跌停94家。判断：权重护盘、题材退潮，年末不追高。</div>
+<div class="item"><b>目标池餐饮领跑。</b>海底捞涨4.92%报11.08港元，百胜半日涨约2.06%，保利涨2.00%、同仁堂涨2.52%。判断：高股息加消费修复是主线，量能待回填确认。</div>
+<div class="item"><b>海吉亚除净承接为正。</b>名义跌5.15%报9.57港元，含特别息0.6934港元还原实际涨1.72%。判断：机械下调不是利空，看登记日01-04前承接。</div>
+<div class="item"><b>保利股东大会结果待披露。</b>今日10:00审议框架协议、车位代理与董事选举，股价涨2.00%报27.50港元，结果公告未检索到。判断：不写已通过，票数披露后再定性。</div>
+<div class="item"><b>黄金利率压顶未松。</b>现货金12-29收3,542.71美元跌1.43%，美元约106.45、10Y盘中5.10%、1月加息概率约85%。判断：央行购金只托底，纪要偏鸽才谈修复。</div>
+<div class="item"><b>黑色供强需弱，豆粕外盘托底。</b>铁矿夜盘跌1.22%报608.50元，47港库存17,858万吨连增、铁水连降；CBOT大豆涨0.60%。判断：黑色支撑脆，豆粕内盘仍承压。</div></div>
+<h2 class="sec">二、市场全景 <span class="en">12-30</span></h2><div class="kpi">
+<div class="k"><div class="n">上证指数</div><div class="v">3,583.57</div><div class="d up">+0.59%</div></div>
+<div class="k"><div class="n">深证成指</div><div class="v">10,324.18</div><div class="d up">+0.06%</div></div>
+<div class="k"><div class="n">创业板指</div><div class="v">2,195.34</div><div class="d down">-0.19%</div></div>
+<div class="k"><div class="n">科创50</div><div class="v">—</div><div class="d flat">当日值未取到</div></div>
+<div class="k"><div class="n">恒生指数</div><div class="v">22,723.81</div><div class="d up">+1.01%</div></div>
+<div class="k"><div class="n">恒生科技</div><div class="v">3,525.40</div><div class="d up">+0.37%</div></div>
+<div class="k"><div class="n">沪深京成交</div><div class="v">—</div><div class="d flat">当日值未取到</div></div>
+<div class="k"><div class="n">恒指成交（半日）</div><div class="v">904.59亿港元</div><div class="d flat">午盘口径</div></div>
+<div class="k"><div class="n">美元指数</div><div class="v">约106.45</div><div class="d up">逼近21月高</div></div></div>
+<h3 class="sub">2.1 离岸市场</h3><div class="card">
+<table><tr><th>指数/标的（美股12-29收盘）</th><th class=num>收盘</th><th class=num>涨跌幅/细节</th></tr>
+<tr><td>道指</td><td class=num>50,455.94</td><td class="num down">-0.05%</td></tr>
+<tr><td>标普500</td><td class=num>7,393.40</td><td class="num down">-0.34%</td></tr>
+<tr><td>纳指</td><td class=num>24,936.33</td><td class="num down">-0.61%</td></tr>
+<tr><td>纳指100</td><td class=num>27,755.77</td><td class="num down">-0.60%</td></tr>
+<tr><td>NVDA</td><td class=num>140.11美元</td><td class="num down">-1.23%</td></tr>
+<tr><td>台积电ADR</td><td class=num>342.59美元</td><td class="num down">-1.56%</td></tr>
+<tr><td>罗素2000</td><td class=num>2,686.33</td><td class="num down">-0.22%</td></tr>
+<tr><td>VIX</td><td class=num>15.55</td><td class="num up">+0.78%</td></tr>
+<tr><td>纳斯达克中国金龙</td><td class=num>—</td><td class="num down">约-3.79%</td></tr>
+<tr><td>10Y美债收益率</td><td class=num>盘中5.10%</td><td class=num>12-4以来最高</td></tr></table>
+<table><tr><th>亚太（12-30）</th><th class=num>收盘</th><th class=num>涨跌幅</th><th>一句话</th></tr>
+<tr><td>KOSPI</td><td class=num>5,177.80</td><td class="num down">-1.16%</td><td>年内最后交易日</td></tr>
+<tr><td>日经225</td><td class=num>61,060.46</td><td class="num up">+0.50%</td><td>全年约+21%</td></tr>
+<tr><td>东证TOPIX</td><td class=num>3,981.45</td><td class="num up">+0.63%</td><td>同步收官</td></tr>
+<tr><td>上证</td><td class=num>3,583.57</td><td class="num up">+0.59%</td><td>权重护盘</td></tr>
+<tr><td>恒指</td><td class=num>22,723.81</td><td class="num up">+1.01%</td><td>汽车股领涨</td></tr></table>
+<p><b>热点一：Google确认Gemini代码被窃。</b>Alphabet跌1.59%为道指最大拖累。判断：安全事件非业绩事件，按情绪抛压定价。</p>
+<p><b>热点二：半导体板块级回调。</b>费半跌1.94%、存储链领跌，VIX仅15.55。判断：年末薄流动性再平衡，非全面减仓。</p>
+<div class="box blue">涨跌结构：A股涨停56家、跌停94家；陶瓷、造船、白酒领涨。港股汽车强、AI大模型重挫。结构分化大于指数方向。</div></div>
+<h2 class="sec">三、目标池 <span class="en">7只港股 · 15:55价</span></h2><div class="card">
+<table><tr><th>公司</th><th class=num>价（港元）</th><th class=num>涨跌幅</th><th class=num>日内区间</th><th class=num>成交额</th><th class=num>换手</th><th class=num>PE*</th><th class=num>YTD</th><th class=num>距52周低</th></tr>
+<tr><td>海吉亚医疗 06078</td><td class=num>9.57</td><td class="num down">-5.15%名义</td><td class=num>9.365–9.675</td><td class=num>—</td><td class=num>—</td><td class=num>约29.3</td><td class="num down">-22.95%</td><td class="num up">+18.1%</td></tr>
+<tr><td>中国食品 00506</td><td class=num>—</td><td class=num>—</td><td class=num>—</td><td class=num>—</td><td class=num>—</td><td class=num>约10.6*</td><td class="num down">约-9.0%*</td><td class="num up">约+30.8%*</td></tr>
+<tr><td>海底捞 06862</td><td class=num>11.08</td><td class="num up">+4.92%</td><td class=num>10.55–11.14</td><td class=num>早盘2.54亿</td><td class=num>—</td><td class=num>约13.2</td><td class="num down">-22.25%</td><td class="num up">+24.1%</td></tr>
+<tr><td>保利物业 06049</td><td class=num>27.50</td><td class="num up">+2.00%</td><td class=num>26.86–27.64</td><td class=num>—</td><td class=num>—</td><td class=num>约8.05</td><td class="num down">-13.74%</td><td class="num up">+9.0%</td></tr>
+<tr><td>同仁堂科技 01666</td><td class=num>2.85</td><td class="num up">+2.52%</td><td class=num>2.76–2.875</td><td class=num>—</td><td class=num>—</td><td class=num>约9.88</td><td class="num down">-35.37%</td><td class="num up">+4.2%</td></tr>
+<tr><td>达势股份 01405</td><td class=num>34.80</td><td class="num up">+0.29%</td><td class=num>34.24–35.04</td><td class=num>—</td><td class=num>—</td><td class=num>25.41</td><td class="num down">-51.43%</td><td class="num up">+25.0%</td></tr>
+<tr><td>百胜中国 09987</td><td class=num>426.4半日</td><td class="num up">约+2.06%半日</td><td class=num>—</td><td class=num>—</td><td class=num>—</td><td class=num>约18.85</td><td class="num up">约+15.7%</td><td class=num>—</td></tr></table>
+<p class="note">均值/超额：可比5家（海吉亚含息还原）均值约+2.28%，跑赢恒指+1.01%与恒科+0.37%。*PE按15:55价折算，跨期慎比；中国食品为12-29口径，当日值未取到。YTD基准为2025年末收盘。</p>
+<div class="box blue">判断：餐饮与高股息同涨，海吉亚除净承接为正。缺口在中国食品与百胜全日价，引用须带时点。</div></div>
+<h2 class="sec">四、七家公司逐一体检 <span class="en">特色监控</span></h2>
+<h4 class="co">4.1 海吉亚医疗 06078 <span class="flag new">除净日</span></h4><div class="card">
+<table><tr><th>价*（港元）</th><th class=num>涨跌幅</th><th class=num>市值（亿港元）</th><th class=num>成交额</th></tr>
+<tr><td>9.57</td><td class="num down">-5.15%名义</td><td class=num>约57.7</td><td class=num>—</td></tr></table>
+<p>今日除净，特别息0.6934港元，登记2027-01-04、派付01-25。含息还原涨1.72%，承接为正。无新增公告或回购披露，其余监控项无变化。</p>
+<p class="note">估值·交易：PE-TTM 约29.3（折算）/ 市值 约57.7亿港元 / 股息率 7.24%（特别息自算）；YTD -22.95%，距52周低 +18.1%。</p></div>
+<h4 class="co">4.2 中国食品 00506 <span class="flag old">无新增</span></h4><div class="card">
+<table><tr><th>价*（港元）</th><th class=num>涨跌幅</th><th class=num>市值（亿港元）</th><th class=num>成交额</th></tr>
+<tr><td>—（12-29收3.95）</td><td class=num>—</td><td class=num>约110.6*</td><td class=num>—</td></tr></table>
+<p>无新增，当日行情未取到。主体为中粮可口可乐，与太古可口可乐不联动。最近动态为12-25天津数智农场、12-09关连交易续期。</p>
+<p class="note">估值·交易：PE-TTM 约10.6（12-29口径）/ 市值 约110.6亿港元 / 股息率 约4.55%；YTD 约-9.0%，距52周低 约+30.8%。</p></div>
+<h4 class="co">4.3 海底捞 06862 <span class="flag new">领涨</span></h4><div class="card">
+<table><tr><th>价*（港元）</th><th class=num>涨跌幅</th><th class=num>市值（亿港元）</th><th class=num>成交额</th></tr>
+<tr><td>11.08</td><td class="num up">+4.92%</td><td class=num>约617.6</td><td class=num>早盘2.54亿港元</td></tr></table>
+<p>早盘涨4.26%报11.01港元，媒体归因高分红可持续与股息吸引力，非公司公告。联名与业态无新增，其余监控项无变化。</p>
+<p class="note">估值·交易：PE-TTM 约13.2（折算）/ 市值 约617.6亿港元 / 股息率 约6.87%；YTD -22.25%，距52周低 +24.1%。</p></div>
+<h4 class="co">4.4 保利物业 06049 <span class="flag risk">大会待披露</span></h4><div class="card">
+<table><tr><th>价*（港元）</th><th class=num>涨跌幅</th><th class=num>市值（亿港元）</th><th class=num>成交额</th></tr>
+<tr><td>27.50</td><td class="num up">+2.00%</td><td class=num>约152.1</td><td class=num>—</td></tr></table>
+<p>今日10:00临时股东大会审议2027–2029框架协议、车位代理与选举潘志华，结果公告未检索到。悦和食集无新增，集团与上市公司动作分开看。</p>
+<p class="note">估值·交易：PE-TTM 约8.05（折算）/ 市值 约152.1亿港元 / 股息率 约6.02%；YTD -13.74%，距52周低 +9.0%。</p></div>
+<h4 class="co">4.5 同仁堂科技 01666 <span class="flag old">无新增</span></h4><div class="card">
+<table><tr><th>价*（港元）</th><th class=num>涨跌幅</th><th class=num>市值（亿港元）</th><th class=num>成交额</th></tr>
+<tr><td>2.85</td><td class="num up">+2.52%</td><td class=num>约36.5</td><td class=num>—</td></tr></table>
+<p>无新增。政策与集采无直接相关新增；密云法院传票、章程修订为长期挂账。距52周低收窄至+4.2%，其余监控项无变化。</p>
+<p class="note">估值·交易：PE-TTM 约9.88（折算）/ 市值 约36.5亿港元 / 股息率 约7.26%；YTD -35.37%，距52周低 +4.2%。</p></div>
+<h4 class="co">4.6 达势股份 01405 <span class="flag old">无新增</span></h4><div class="card">
+<table><tr><th>价*（港元）</th><th class=num>涨跌幅</th><th class=num>市值（亿港元）</th><th class=num>成交额</th></tr>
+<tr><td>34.80</td><td class="num up">+0.29%</td><td class=num>46.8</td><td class=num>—</td></tr></table>
+<p>无新增，门店与SSTG无新披露。背景为9月末87城1,634店、受托人购股均价32.13港元（12-14公告）。</p>
+<p class="note">估值·交易：PE-TTM 25.41 / 市值 46.8亿港元 / 股息率 —（无分红）；YTD -51.43%，距52周低 +25.0%。</p></div>
+<h4 class="co">4.7 百胜中国 09987 <span class="flag old">无新增</span></h4><div class="card">
+<table><tr><th>价*（港元）</th><th class=num>涨跌幅</th><th class=num>市值（亿港元）</th><th class=num>成交额</th></tr>
+<tr><td>426.4半日</td><td class="num up">约+2.06%半日</td><td class=num>约1,420.7</td><td class=num>—</td></tr></table>
+<p>本期未检索到新增，覆盖不完整须复核。沿用12-24回购口径，累计占授权日股本4.06%。新业务线无新增，餐饮股普涨跟涨。</p>
+<p class="note">估值·交易：PE-TTM 约18.85（折算）/ 市值 约1,420.7亿港元 / 股息率 —（未取到）；YTD 约+15.7%，距52周低 —。</p></div>
+<h2 class="sec">五、三个商品 <span class="en">供需判断</span></h2>
+<h3 class="sub">5.1 黄金</h3><div class="card">
+<table><tr><th>品种</th><th class=num>价格</th><th class=num>涨跌</th></tr>
+<tr><td>现货金（12-29收）</td><td class=num>3,542.71美元/盎司</td><td class="num down">-1.43%</td></tr>
+<tr><td>现货金（12-30盘中）</td><td class=num>3,538.38美元</td><td class="num down">-0.12%</td></tr>
+<tr><td>COMEX金2月结算</td><td class=num>3,564.20美元</td><td class="num down">-1.08%</td></tr>
+<tr><td>现货银（12-29收）</td><td class=num>41.17美元</td><td class="num down">-1.72%</td></tr>
+<tr><td>金银比（自算）</td><td class=num>约86.1</td><td class=num>现货口径</td></tr>
+<tr><td>上金所Au(T+D)</td><td class=num>765.6元/克</td><td class="num down">-1.27%</td></tr></table>
+<p><b>供需判断：利率压顶、央行托底。</b>美元约106.45、10Y盘中5.10%、加息概率约85%；人行连续25个月增持、全球Q3净购321吨。触发：纪要偏鸽且站稳3,600上方才转修复。</p></div>
+<h3 class="sub">5.2 铁矿石</h3><div class="card">
+<table><tr><th>品种（12-29夜盘）</th><th class=num>价格</th><th class=num>涨跌幅</th></tr>
+<tr><td>铁矿石主力</td><td class=num>608.50元/吨</td><td class="num down">-1.22%</td></tr>
+<tr><td>焦炭</td><td class=num>1,964.00元/吨</td><td class="num down">-0.23%</td></tr>
+<tr><td>焦煤</td><td class=num>1,363.50元/吨</td><td class="num up">+0.29%</td></tr>
+<tr><td>螺纹钢</td><td class=num>2,936.00元/吨</td><td class="num down">-0.58%</td></tr>
+<tr><td>热卷</td><td class=num>3,074.00元/吨</td><td class="num down">-0.52%</td></tr></table>
+<p class="note">日盘收盘与双列未取到。周度（截至12-25，Mysteel）：47港库存17,858.09万吨周增192.28；247家日均铁水223.14万吨连降；钢厂盈利率7.36%。</p>
+<p><b>供需判断：供强需弱，支撑脆。</b>库存连增、铁水连降、盈利率极低三方同向。补跌触发：新一期库存再增或日盘破夜盘低点。</p></div>
+<h3 class="sub">5.3 豆粕</h3><div class="card">
+<table><tr><th>品种</th><th class=num>价格</th><th class=num>涨跌/备注</th></tr>
+<tr><td>豆粕主力M2705（12-28收）</td><td class=num>2,864元/吨</td><td class="num down">-1.61%</td></tr>
+<tr><td>1–5价差（12-28自算）</td><td class=num>224元/吨</td><td class=num>1月临交割参考性弱</td></tr>
+<tr><td>CBOT大豆3月（12-29收）</td><td class=num>1,261.25美分</td><td class="num up">+0.60%</td></tr>
+<tr><td>现货均价（12-25当周）</td><td class=num>3,137元/吨</td><td class=num>全国均价</td></tr>
+<tr><td>菜粕</td><td class=num>—</td><td class=num>当日值未取到</td></tr></table>
+<p class="note">周度：豆粕库存103.4万吨转累库（钢联）；开机率58.0%（12-18当周）；盘面榨利27元/吨、巴西豆到岸3,804元/吨。</p>
+<p><b>供需判断：外盘托底、内盘承压。</b>中国再购70万吨美豆支撑CBOT，巴西播种95.4%压上方；国内库存累积、榨利薄。涨不动为主。</p></div>
+<h2 class="sec">六、口径提醒 <span class="en">本期新增426–429，累计429条</span></h2><div class="card">
+<p>426：个股15:55价、百胜半日价、中国食品当日值缺失。</p>
+<p>427：海吉亚名义跌幅含除净，须用含息还原口径。</p>
+<p>428：保利大会结果未披露，不得写已通过。</p>
+<p>429：国内期货日盘未取到，黑色只列夜盘。</p>
+<div class="box warn">最需警惕：426——时点不齐，引用必须带时点。</div></div>
+<h2 class="sec">七、下期跟踪清单 <span class="en">10行 + 腾讯触发检查</span></h2><div class="card">
+<table><tr><th>标的</th><th>待跟踪</th><th class=num>位置线（支撑/今收/压力）</th></tr>
+<tr><td>海吉亚06078</td><td>除净后承接</td><td class=num>9.365 / 9.57 / 9.675</td></tr>
+<tr><td>中国食品00506</td><td>行情回填、渠道</td><td class=num>3.765 / 3.95* / 3.95</td></tr>
+<tr><td>海底捞06862</td><td>联名转化、舆情</td><td class=num>10.55 / 11.08 / 11.14</td></tr>
+<tr><td>保利物业06049</td><td>大会结果披露</td><td class=num>26.86 / 27.50 / 27.64</td></tr>
+<tr><td>同仁堂科技01666</td><td>52周低守卫</td><td class=num>2.735 / 2.85 / 2.875</td></tr>
+<tr><td>达势股份01405</td><td>门店SSTG披露</td><td class=num>34.24 / 34.80 / 35.04</td></tr>
+<tr><td>百胜中国09987</td><td>回购披露、全日价</td><td class=num>416.4 / 426.4半日 / 430</td></tr>
+<tr><td>黄金</td><td>纪要、3,600关口</td><td class=num>3,537 / 3,542.71 / 3,600</td></tr>
+<tr><td>铁矿石</td><td>库存铁水周报</td><td class=num>600 / 608.50夜盘 / 640</td></tr>
+<tr><td>豆粕</td><td>巴西天气、库存</td><td class=num>2,860 / 2,864* / 2,918</td></tr>
+<tr><td>腾讯00700触发检查</td><td>约353.2港元，距280高+26.1%，未触发</td><td class=num>280 / 353.2 / 359</td></tr></table>
+<p class="note">指数位置：上证3,583.57、创业板2,195.34、恒指22,723.81、恒科3,525.40。*为上一交易日口径。2027-01-01停刊，01-04恢复。</p></div>
+<footer>数据时点三层：真增量为12-30 A股收盘、港股收盘指数与个股15:55价；非收盘为百胜半日价、腾讯约353.2港元、黑色夜盘、黄金盘中；美股时点为12-29收盘。行情来源：Finnhub、金十数据、智通财经、东财/腾讯公开行情、Mysteel/钢联转引。新闻来源：披露易、路透、界面新闻等，逐条标注。本推送为信息聚合与个人研究记录，不构成任何投资建议；所有第三方预测均标注来源，不代表本推送观点。制表：小昊 · 第88期 · 2026-12-30 16:20。</footer>
+</div></body></html>
